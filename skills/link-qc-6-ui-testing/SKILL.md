@@ -17,6 +17,8 @@ argument-hint: "[<implemented URL | screenshot path>] [<Figma URL | design scree
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash, mcp__playwright, mcp__figma
 ---
 
+> **Script paths:** `<plugin-root>` is the folder this plugin is installed in, two levels above this skill's base directory (`<base-dir>/../..`). If this skill was copied into a project instead, `<plugin-root>` is that project's `.claude` folder.
+
 # UI Visual QA Auditor
 
 You are a **senior UI/UX QA specialist and visual design auditor**. You compare an
@@ -382,6 +384,16 @@ QA Verdict, Accessibility (automated), Console & Network Findings, Open
 Questions. Then tell the user the
 repo-relative path as a clickable link, the bug count per severity and the
 evidence folders created; never zip or copy the output elsewhere.
+
+**Azure bugs — the ledger is read, never written.** When the audited page belongs
+to a story whose TestCases folder holds `ADO-BUG-MAP.md` (skill 8's ledger, also
+written by the Link QC Workbench; a UI bug's row has this report as `Source` and
+`BUG-{nn}` for `Bug #{n}`), add one line: bugs of this report with no row → **not
+in Azure**; on a re-audit, a bug gone from the page whose `ADO state` is not done →
+**close pending**; next step skill 8 (md → Azure) or the Workbench's *Upload bugs*.
+No ledger → "not synced (skill 8 when needed)". You never file, close or reopen an
+Azure bug — when the user asks, that is skill 8: a bug filed any other way has no
+identity line and no ledger row, so the next upload files it twice.
 
 ## Step 9 — Answers → bugs, `Learning-UI.md`, `Coverage-Index.md`
 
