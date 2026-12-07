@@ -1,8 +1,8 @@
 {
   "upstream": "AhmedZaher1233/Link_AI_Pro",
-  "upstreamSha": "ed5eeb7",
-  "hash": "f40ddeddb24f14644a4d57370ebc7d31ecda926aeb089a4350513d3106b53ed2",
-  "version": "1.3.2",
+  "upstreamSha": "c1bf1b3",
+  "hash": "196391b70e65c82d426d26beacd6dd8bb695e6c015a710dd626e47054f282ac2",
+  "version": "1.3.3",
   "skills": [
     "ado-bug-report",
     "link-qc-1-generate-update-testing-structure",
